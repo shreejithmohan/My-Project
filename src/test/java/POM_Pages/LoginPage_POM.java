@@ -22,8 +22,8 @@ public class LoginPage_POM extends BasePage {
     @FindBy(id = "login-button")
     private WebElement loginButton;
 
-    @FindBy(css = "h3[data-test='error']")
-    private WebElement errorMessage;
+//    @FindBy(css = "h3[data-test='error']")
+//    private WebElement errorMessage;
 
     
  // Actions repository
@@ -50,11 +50,11 @@ public class LoginPage_POM extends BasePage {
         clickLogin();
     }
 
-    public boolean isErrorDisplayed() {
-        try {
-            return errorMessage.isDisplayed();
-        } catch (Exception e) {
-            return false;
-        }
-    }
+//    public boolean isErrorDisplayed() {
+//        try {
+//            return errorMessage.isDisplayed();
+//        } catch (Exception e) {
+//            return false;
+//        }
+//    }
 }
